@@ -1,0 +1,69 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "api-response-validation;get-oauth-token",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Get OAuth token",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I load test data for \"Get OAuth Token\"",
+            "match": {
+              "location": "features\\step-definitions\\apiSteps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2699099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I send the API request",
+            "match": {
+              "location": "features\\step-definitions\\apiSteps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 323245299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "features\\step-definitions\\apiSteps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 833700
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJhY2Nlc3NfdG9rZW4iOiAiZXlKcmFXUWlPaUpvVnpsMGVXSldiM2RWWkd0VmJFRmFjWGx3WWpZeUlpd2lZV3huSWpvaVVsTXlOVFlpZlEuZXlKemRXSWlPaUkzV2xGak5uSTRhRWhKZEdKU1NGZExXa0pwWTBWaklpd2lhWE56SWpvaWFIUjBjSE02THk5a2JTMTFheTVwYm1admNtMWhkR2xqWVdOc2IzVmtMbU52YlM5aGRYUm9laTF6WlhKMmFXTmxJaXdpWTJ4cFpXNTBYMmxrSWpvaU4xcFJZelp5T0doSVNYUmlVa2hYUzFwQ2FXTkZZeUlzSW1GMVpDSTZJa0ZRU1VNaUxDSnVZbVlpT2pFM05UYzBNVGswTlRNc0ltOXlaMTlwWkNJNkltaEdSMlZxU21FNVltTkZhbTV6ZW1vM04xRk1XVXNpTENKelkyOXdaU0k2V3lKbGVHVmpkWFJsSWwwc0ltRmtaR2wwYVc5dVlXeGZZMnhoYVcwaU9pSmxkMjluU1VOS01XTXlWbmxUVjFGcFNVUnZaMGxxV2pCVmJVWjJXbGM1Y21WWGQzZGhibFpKWlZWb1JXRnVXa2RoTURCcFRFRnZaMGxEU2pGak1sWjVWRzFHZEZwVFNXZFBhVUZwWXpKRmRHSlhVblJNV0ZKd1dXMU9ka3hZVm5wYVdFcEJXVmRTZEdGWVNtaGlSMlI1WWpOV2QweHRVbXhrYVVselEybEJaMGx0TVdoaWJVWnVXbGRTUW1OSGJIcEphVUUyU1VaeloxaFRkMHRKUTBGcFdWZDRjMVZ0Vm5waU0xWjVXVEpXZWtscFFUWkpSMXBvWWtoT2JFTnVNRDBpTENKbGVIQWlPakUzTlRjME1qTXdOVE1zSW1saGRDSTZNVGMxTnpReE9UUTFNeXdpWTJ4cFpXNTBYMjVoYldVaU9pSk5SRTB0VkdsaVkyOGlMQ0pxZEdraU9pSTRabUUxT0dJeU1pMWxZVGRrTFRRM01qVXRZakJrWkMxaE1XSTJabUUyT0RKa1pURWlmUS5DMy0zdUdKT0FkN3ZaMnJlX3NsS013V2k4dzk4eWNYd3Y4U3dmelBvQXFkdjhRdFVfTVhGU2RTNS1BbUoxT3NQSmxndXdXUUZJTUtJN09OSk1DS1piT1l2Z3NmLUdZUjZRVnNOQU9aVmVmTjViR3gtNWpxci02dVhuVWM0c3RLSlRaMXI2cktJdk1TWmhidmIzNVlOV1Y1WmhNV0czTEFJTy1rX0FaQThxbnFrdzVEbzM0ZDRtQjVtTXhfUUZDQ3hWalBjbU5GcGQwLXFuTUVVdWN1bThVa2NjWjJwdWp5VUlrN1R0ZUlWaG80eDVERGNJQVdaamUxNm83ZVpOMTJhT2habEtRdWxrdko4V0tyV1RkTzFVNzNPT0NFbFRqTFIzbmxhNGtEZWw2VmIyTC04YTN3Vy1yWWlUbHJPTzhqaU8zd0lNVEx6aDNDd2VqdXhDTVNmc3ciLAogICJzY29wZSI6ICJleGVjdXRlIiwKICAidG9rZW5fdHlwZSI6ICJiZWFyZXIiLAogICJleHBpcmVzX2luIjogMzYwMAp9",
+                "mime_type": "application/json"
+              }
+            ]
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "api-response-validation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "API Response Validation",
+    "tags": [],
+    "uri": "features\\api.feature"
+  }
+]
